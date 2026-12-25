@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="LateCert v1.0.0: Pure-Init Lean 4.37.0 Polyhedral LATE Restrictions and Zero-MC 4-QP CLR Inference for arXiv:2611.21496">
+  <defs>
+    <linearGradient id="lc-d-top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4DA3FF"/>
+      <stop offset="33%" stop-color="#FF6B6B"/>
+      <stop offset="66%" stop-color="#FFD166"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="lc-d-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <clipPath id="lc-d-clip">
+      <rect x="2" y="2" width="896" height="316" rx="18"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#lc-d-clip)">
+    <rect x="2" y="2" width="896" height="316" rx="18" fill="url(#lc-d-bg)" stroke="#24334D" stroke-width="1.5"/>
+    <rect x="2" y="2" width="896" height="5" fill="url(#lc-d-top)"/>
+    <text x="32" y="47" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="31" font-weight="700" fill="#F8FAFC">LateCert</text>
+    <rect x="180" y="24" width="76" height="26" rx="13" fill="#172B4D" stroke="#2D4F85" stroke-width="1"/>
+    <text x="218" y="42" text-anchor="middle" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="13.5" font-weight="700" fill="#7CC0FF">v1.0.0</text>
+    <rect x="266" y="24" width="166" height="26" rx="13" fill="#2A1C4A" stroke="#5B3B99" stroke-width="1"/>
+    <text x="349" y="42" text-anchor="middle" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="13.5" font-weight="700" fill="#C4B5FD">arXiv:2611.21496</text>
+    <rect x="442" y="24" width="146" height="26" rx="13" fill="#3B2B12" stroke="#785319" stroke-width="1"/>
+    <text x="515" y="42" text-anchor="middle" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="13.5" font-weight="700" fill="#FCD34D">5 Pillars · W1-W3</text>
+    <rect x="598" y="24" width="164" height="26" rx="13" fill="#103629" stroke="#1E6B50" stroke-width="1"/>
+    <text x="680" y="42" text-anchor="middle" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="13.5" font-weight="700" fill="#6EE7B7">Pure-Init · 0 B GPU</text>
+    <text x="32" y="75" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="14.5" font-weight="500" fill="#94A3B8">Polyhedral LATE Restrictions &amp; Weak-IV-Safe Zero-MC CLR Inference · ConstellationCore v1.5.0</text>
+
+    <g transform="translate(32,94)">
+      <rect width="408" height="96" rx="14" fill="#162238" stroke="#293C5C" stroke-width="1.2"/>
+      <text x="18" y="26" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#7CC0FF">PALOMAR 5-KERNEL LEAN 4.37.0</text>
+      <text x="18" y="58" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">108 Thms · 5/5 Kernels</text>
+      <text x="18" y="81" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="13" font-weight="500" fill="#94A3B8">58 domain + 50 algebra · 54 pins · 8/8 neg fail</text>
+    </g>
+
+    <g transform="translate(460,94)">
+      <rect width="408" height="96" rx="14" fill="#162238" stroke="#293C5C" stroke-width="1.2"/>
+      <text x="18" y="26" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#6EE7B7">EXACT RATIONAL ORACLE PARITY</text>
+      <text x="18" y="58" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">144 / 144 Vectors (r = 1.0)</text>
+      <text x="18" y="81" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="13" font-weight="500" fill="#94A3B8">744 exact Fraction checks · 0.0 drift · WireJson</text>
+    </g>
+
+    <g transform="translate(32,204)">
+      <rect width="408" height="96" rx="14" fill="#162238" stroke="#293C5C" stroke-width="1.2"/>
+      <text x="18" y="26" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#C4B5FD">ZERO-MC 4-QP CLR &amp; RED-TEAM</text>
+      <text x="18" y="58" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">4/4 Classes · 4.5x AR Lift</text>
+      <text x="18" y="81" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="13" font-weight="500" fill="#94A3B8">RT1 weak-IV · RT2 W2 · RT3 W3 · RT4 np&lt;30</text>
+    </g>
+
+    <g transform="translate(460,204)">
+      <rect width="408" height="96" rx="14" fill="#162238" stroke="#293C5C" stroke-width="1.2"/>
+      <text x="18" y="26" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#FCA5A5">ANTI-GOODHART DUAL TCB</text>
+      <text x="18" y="58" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">0.8024% Tier-1 Ex-Vendor</text>
+      <text x="18" y="81" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="13" font-weight="500" fill="#94A3B8">40 / 4,985 owned LOC · 6/6 self-test · Channel-1 RO</text>
+    </g>
+  </g>
+</svg>

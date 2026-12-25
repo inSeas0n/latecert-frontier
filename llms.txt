@@ -1,0 +1,18 @@
+# LateCert — Pure-Init Lean 4.37.0 Polyhedral LATE & Zero-MC CLR (`arXiv:2611.21496`)
+> Formal 5-pillar Kitagawa polyhedron, weak-IV linear null, bilinear Schur sufficient statistic, constrained LR/CI, and Channel-1 Connectome v10 Pillar 10B certification for D'Haultfoeuille, Hazard & Ketz (`arXiv:2611.21496v1`), consuming verbatim ConstellationCore v1.5.0 (`RatQ`, `LinAlg`, `CertComb`, `WireJson`; 28 refs) with stdlib Python zero-MC 4-QP CLR inference.
+> Author: Jordan D. Endres (Independent Researcher, Madison, WI, ORCID 0009-0007-1081-324X, https://jordanendres.com). AI: Gemini 4 Neon (XHigh). Independent research; not affiliated with paper authors, CREST, PSE, Google/DeepMind/Alphabet, or Springer Nature.
+
+## Verified Metrics (0 B GPU)
+- Lean 4.37.0 (`lake_dir = "lean"`): 18 positive modules (17 owned + 1 vendored `ConstellationCoreSingle.lean` v1.5.0, 62/62 jobs, 0 Mathlib, 0 sorry, 0 native_decide)
+- Theorems: 108 project public theorems (58 domain + 50 `RatQAlgebra`; 20 `[]`, 88 `[propext]`, 0 Classical.choice, 0 Quot.sound) + 254 canon = 362 public total
+- Palomar `lean/Challenge.lean`: 27 `example`s, 54 `#guard_msgs` pins (16 `[]`, 38 `[propext]`); 5/5 kernels `KERNEL_PARANOID` (con-leche, con-ron, lean-kernel-challenge, leanchecker-paranoid, nanoda_bin)
+- Golden parity: 144/144 Lean-emitted vectors vs `fractions.Fraction` (744 scalar checks, `r = 1.0`, `0.0` drift, `PASS_EXACT_PARITY`)
+- Engine & red-team: `python/late_clr.py` zero-MC <= 4-QP CLR + Appendix A Table 2 CI inversion + exact face-enumeration QP + 4/4 red-team (`RT1` weak-IV, `RT2` W2, `RT3` `4.5x` AR lift W3, `RT4` `n*p < 30`) + read-only Channel-1 audit (`?mode=ro`)
+- Anti-Goodhart Dual TCB (25 owned / 26 total files): Tier-1 40 LOC (`0.8024% <= 5.00%` of 4,985 owned LOC) + Tier-2 171 + Proofs 2,262 + Host 2,512 = 4,985; + 4,109 vendor excluded = 9,094 full (`0.4399%`)
+- Controls: 8/8 lowercase `lean/neg/neg_01..08.lean` kernel refutations (`rc = 1`); 6/6 `trust_audit` self-tests; 11/11 pytest; 0 `ruff` issues
+
+## Key Repo-Relative Files
+- `lean/Challenge.lean` & `lean/LateCert/Spec/SecuritySpec.lean`: 54 Palomar pins & 40-LOC Tier-1 spec
+- `python/late_clr.py` & `scripts/channel1_connectome_late_audit.py`: Zero-MC 4-QP CLR engine & read-only audit
+- `docs/REPORT.md` & `docs/TRUSTED_BASE.md`: Technical report & Dual-TCB audit
+- `scripts/verify_all.py`, `comparator.json`, `formalization.yaml`: Verifier & Palomar v0.4 metadata

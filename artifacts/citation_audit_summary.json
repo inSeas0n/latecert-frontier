@@ -1,0 +1,30 @@
+{
+  "schema_version": "latecert.citation_audit_summary.v1",
+  "ok": true,
+  "manuscript": "docs/REPORT.md",
+  "total_references": 7,
+  "verified_correct": 7,
+  "fabricated_references": 0,
+  "unresolved_count": 0,
+  "minor_inconsistency": 0,
+  "major_inconsistency": 0,
+  "skipped_count": 0,
+  "fulltext_claim_check": {
+    "matched_references": 1,
+    "matched_ref_ids": ["ref-1"],
+    "total_claims_checked": 74,
+    "supported": 38,
+    "inconclusive": 8,
+    "contradicted": 0,
+    "no_fulltext": 28
+  },
+  "references": [
+    {"ref_id": "ref-1", "status": "CORRECT", "matched_source": "openalex", "id": "arXiv:2611.21496v1"},
+    {"ref_id": "ref-2", "status": "CORRECT", "matched_source": "openalex", "id": "10.2307/2951620"},
+    {"ref_id": "ref-3", "status": "CORRECT", "matched_source": "openalex", "id": "10.3982/ecta11974"},
+    {"ref_id": "ref-4", "status": "CORRECT", "matched_source": "openalex", "id": "10.1080/01621459.1997.10474074"},
+    {"ref_id": "ref-5", "status": "CORRECT", "matched_source": "openalex", "id": "10.1111/1468-0262.00438"},
+    {"ref_id": "ref-6", "status": "CORRECT", "matched_source": "openalex", "id": "10.1214/aoms/1177730090"},
+    {"ref_id": "ref-7", "status": "CORRECT", "matched_source": "web_search", "id": "10.5281/zenodo.25631974"}
+  ]
+}

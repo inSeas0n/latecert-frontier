@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use LateCert or its Pure-Init Lean 4.37.0 polyhedral LATE proofs and zero-MC 4-QP CLR engine, please cite it as below."
+type: software
+title: "LateCert: Pure-Init Lean 4.37.0 Polyhedral LATE Restrictions & Weak-IV-Safe Zero-MC CLR Inference (arXiv:2611.21496)"
+version: "1.0.0"
+date-released: "2026-12-25"
+license:
+  - "MIT"
+  - "CC0-1.0"
+  - "CC-BY-4.0"
+repository-code: "https://github.com/inSeas0n/latecert-frontier"
+url: "https://jordanendres.com"
+authors:
+  - family-names: "Endres"
+    given-names: "Jordan D."
+    email: "jdendres93@gmail.com"
+    orcid: "https://orcid.org/0009-0007-1081-324X"
+keywords:
+  - "LATE"
+  - "Kitagawa polyhedron"
+  - "conditional likelihood ratio"
+  - "weak instruments"
+  - "causal inference"
+  - "econometrics"
+  - "Lean 4"
+  - "formal verification"
+  - "ConstellationCore"
+  - "Palomar"
+abstract: >-
+  Pure-Init Lean 4 (v4.37.0, 0 Mathlib, 0 sorry, 0 native_decide) formal verification of the
+  finite-dimensional algebraic core and stdlib-only zero-Monte-Carlo Python Conditional
+  Likelihood Ratio (CLR) inference engine for Xavier D'Haultfoeuille, Yagan Hazard, and Philipp
+  Ketz (arXiv:2611.21496v1), "Never too LATE: Exploiting restrictions for inference on the Local
+  Average Treatment Effect". Consumes verbatim vendored ConstellationCore v1.5.0 across 4 pillars
+  (RatQ, LinAlg, CertComb, WireJson; 28 canon refs) to certify Theorem 1, Lemma 1, Eqs. (3)-(15),
+  Sections 2.2-2.5, and three exact sharpness witnesses (W1-W3) in Lean, paired with a stdlib
+  Python implementation of Proposition 3's zero-MC at-most-4-QP test and Appendix A Table 2 CI
+  inversion. Proves 108 audited project-owned public theorems (58 domain theorems + 50
+  RatQAlgebra algebra theorems; 20 zero-axiom [], 88 [propext], 0 Classical.choice, 0 Quot.sound)
+  plus 254 vendored canon theorems (362 total), 27 anonymous Challenge.lean examples with 54
+  #guard_msgs axiom pins replayed across 5/5 independent Lean 4 kernels, 8/8 lowercase failing
+  negative controls, 144/144 Lean-emitted exact rational golden vectors verified 1:1 against
+  pure-Python fractions.Fraction (744 scalar comparisons, r = 1.0, 0.0 drift), 4/4 red-team
+  classes (RT1-RT4), read-only Channel-1 Connectome v10 Pillar 10B audit (?mode=ro), and an
+  Anti-Goodhart Dual-TCB Tier-1 specification boundary of 0.8024% (40 / 4,985 project-owned LOC;
+  0.4399% across 9,094 full-repo LOC including 4,109 LOC vendored canon). Independent personal
+  research by Jordan D. Endres with AI assistance from Gemini 4 Neon (XHigh); not affiliated with,
+  endorsed by, or sponsored by Xavier D'Haultfoeuille, Yagan Hazard, Philipp Ketz, CREST, PSE,
+  Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio.

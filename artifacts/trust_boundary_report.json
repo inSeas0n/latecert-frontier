@@ -1,0 +1,192 @@
+{
+  "schema_version": "latecert.dual_tcb.v1",
+  "ok": true,
+  "passed": true,
+  "anti_goodhart_vendor_excluded": true,
+  "max_tier1_ratio": 0.05,
+  "files_scanned_project": 25,
+  "files_scanned_total": 26,
+  "strata_4_project_owned": {
+    "tier1_spec_loc": 40,
+    "tier2_model_loc": 171,
+    "disjoint_proof_lean_loc": 2262,
+    "safe_host_python_loc": 2512,
+    "total_project_owned_loc": 4985,
+    "tier1_ratio": 0.008024,
+    "tier1_percent": 0.8024
+  },
+  "stratum_5_vendored_canon": {
+    "vendored_canon_loc": 4109,
+    "full_repo_loc": 9094,
+    "full_repo_tier1_ratio": 0.004399,
+    "full_repo_tier1_percent": 0.4399
+  },
+  "lean_holes_count": 0,
+  "lean_holes": [],
+  "python_violations_count": 0,
+  "python_violations": [],
+  "per_file": [
+    {
+      "file": "lean/Challenge.lean",
+      "stratum": "stratum3_disjoint_proofs",
+      "code_loc": 218
+    },
+    {
+      "file": "lean/EmitGoldenVectors.lean",
+      "stratum": "stratum3_disjoint_proofs",
+      "code_loc": 350
+    },
+    {
+      "file": "lean/LateCert/Proofs/Channel1Bridge.lean",
+      "stratum": "stratum3_disjoint_proofs",
+      "code_loc": 56
+    },
+    {
+      "file": "lean/LateCert/Proofs/Compositional.lean",
+      "stratum": "stratum3_disjoint_proofs",
+      "code_loc": 62
+    },
+    {
+      "file": "lean/LateCert/Proofs/ConstrainedLrAndCi.lean",
+      "stratum": "stratum3_disjoint_proofs",
+      "code_loc": 110
+    },
+    {
+      "file": "lean/LateCert/Proofs/KitagawaPolyhedron.lean",
+      "stratum": "stratum3_disjoint_proofs",
+      "code_loc": 502
+    },
+    {
+      "file": "lean/LateCert/Proofs/SchurSufficientStat.lean",
+      "stratum": "stratum3_disjoint_proofs",
+      "code_loc": 406
+    },
+    {
+      "file": "lean/LateCert/Proofs/WeakIvLinearNull.lean",
+      "stratum": "stratum3_disjoint_proofs",
+      "code_loc": 105
+    },
+    {
+      "file": "lean/LateCert/RatQAlgebra.lean",
+      "stratum": "stratum3_disjoint_proofs",
+      "code_loc": 330
+    },
+    {
+      "file": "lean/LateCert/Spec/Channel1Bridge.lean",
+      "stratum": "stratum2_tier2_model",
+      "code_loc": 19
+    },
+    {
+      "file": "lean/LateCert/Spec/ConstrainedLrAndCi.lean",
+      "stratum": "stratum2_tier2_model",
+      "code_loc": 13
+    },
+    {
+      "file": "lean/LateCert/Spec/KitagawaPolyhedron.lean",
+      "stratum": "stratum2_tier2_model",
+      "code_loc": 40
+    },
+    {
+      "file": "lean/LateCert/Spec/SchurSufficientStat.lean",
+      "stratum": "stratum2_tier2_model",
+      "code_loc": 82
+    },
+    {
+      "file": "lean/LateCert/Spec/SecuritySpec.lean",
+      "stratum": "stratum1_tier1_spec",
+      "code_loc": 40
+    },
+    {
+      "file": "lean/LateCert/Spec/WeakIvLinearNull.lean",
+      "stratum": "stratum2_tier2_model",
+      "code_loc": 17
+    },
+    {
+      "file": "lean/LateCert.lean",
+      "stratum": "stratum3_disjoint_proofs",
+      "code_loc": 14
+    },
+    {
+      "file": "lean/Vendor/ConstellationCoreSingle.lean",
+      "stratum": "stratum5_vendored_canon",
+      "code_loc": 4109
+    },
+    {
+      "file": "lean/VerifyAxioms.lean",
+      "stratum": "stratum3_disjoint_proofs",
+      "code_loc": 109
+    },
+    {
+      "file": "python/__init__.py",
+      "stratum": "stratum4_safe_host",
+      "code_loc": 0
+    },
+    {
+      "file": "python/late_clr.py",
+      "stratum": "stratum4_safe_host",
+      "code_loc": 1065
+    },
+    {
+      "file": "scripts/build_comparator.py",
+      "stratum": "stratum4_safe_host",
+      "code_loc": 99
+    },
+    {
+      "file": "scripts/channel1_connectome_late_audit.py",
+      "stratum": "stratum4_safe_host",
+      "code_loc": 208
+    },
+    {
+      "file": "scripts/trust_audit.py",
+      "stratum": "stratum4_safe_host",
+      "code_loc": 354
+    },
+    {
+      "file": "scripts/verify_all.py",
+      "stratum": "stratum4_safe_host",
+      "code_loc": 372
+    },
+    {
+      "file": "tests/test_latecert.py",
+      "stratum": "stratum4_safe_host",
+      "code_loc": 300
+    },
+    {
+      "file": "tests/test_red_team.py",
+      "stratum": "stratum4_safe_host",
+      "code_loc": 114
+    }
+  ],
+  "self_test": {
+    "ok": true,
+    "anti_goodhart_vendor_excluded": true,
+    "total_cases": 6,
+    "passed_cases": 6,
+    "cases": [
+      {
+        "name": "anti_goodhart_vendor_excluded",
+        "passed": true
+      },
+      {
+        "name": "reject_lean_sorry_after_string_double_dash",
+        "passed": true
+      },
+      {
+        "name": "reject_lean_sorry_after_quote_char_literal",
+        "passed": true
+      },
+      {
+        "name": "reject_lean_hole_after_primed_ident",
+        "passed": true
+      },
+      {
+        "name": "reject_python_eval_after_string_literal",
+        "passed": true
+      },
+      {
+        "name": "accept_benign_python_string_literal",
+        "passed": true
+      }
+    ]
+  }
+}

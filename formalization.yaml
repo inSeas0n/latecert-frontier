@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: "v0.4"
+
+project:
+  name: "LateCert: Pure-Init Lean 4.37.0 Polyhedral LATE Restrictions & Weak-IV-Safe Zero-MC CLR Inference (arXiv:2611.21496)"
+  description: >-
+    Pure Init-only Lean 4 (v4.37.0, 0 Mathlib, 0 sorry, 0 native_decide) formal verification
+    and stdlib-only zero-Monte-Carlo Python Conditional Likelihood Ratio (CLR) inference suite
+    for Xavier D'Haultfoeuille, Yagan Hazard, and Philipp Ketz (arXiv:2611.21496v1), "Never too
+    LATE: Exploiting restrictions for inference on the Local Average Treatment Effect". Consumes
+    verbatim vendored `ConstellationCore v1.5.0` across 4 pillars (`RatQ`, `LinAlg`, `CertComb`,
+    `WireJson`; 28 canon refs, 0 duplicates) to formalize a five-pillar polyhedral LATE, weak-IV
+    linear null, Schur sufficient statistic, constrained LR/CI, and Channel-1 Connectome v10
+    Pillar 10B bridge covering Theorem 1, Lemma 1, Eqs. (3)-(15), Sections 2.2-2.5,
+    and three exact sharpness witnesses (`W1`-`W3`) in Lean, paired with a stdlib Python
+    implementation of Proposition 3's zero-MC at-most-4-QP CLR test and Appendix A Table 2 CI
+    inversion. Across 18 positive Pure-Init Lean modules under `lean/` (`lake_dir = "lean"`,
+    17 project-owned + 1 verbatim vendored `ConstellationCoreSingle.lean`, 62/62 Lake jobs),
+    proves 108 audited project-owned public theorems (58 domain theorems across Pillars P1-P5
+    + Compositional and 50 `RatQAlgebra` exact rational algebra theorems; 20 zero-axiom `[]`,
+    88 `[propext]`, 0 `Classical.choice`, 0 `Quot.sound`) plus 254 vendored canon theorems
+    (362 public theorems total), restates 27 anonymous headline examples with 54 `#guard_msgs`
+    axiom pins (`16 []`, `38 [propext]`) in `lean/Challenge.lean`, refutes 8/8 lowercase failing
+    negative controls (`lean/neg/neg_01..08.lean`), verifies 144/144 Lean-emitted exact rational
+    golden vectors (`744` scalar `Fraction` comparisons) bit-for-bit against `python/late_clr.py`
+    (`agreement_rate = 1.0`, `pearson_r = 1.0`, `max_abs_drift = 0.0`, `PASS_EXACT_PARITY`),
+    passes 4/4 red-team classes (`RT1`-`RT4`), enforces an Anti-Goodhart Dual-TCB Tier-1 boundary
+    of 0.8024% (`40 / 4,985` project-owned LOC excluding `4,109` LOC vendored canon; `9,094`
+    full-repo LOC, full-repo ratio 0.4399%), and executes a read-only Channel-1 audit (`?mode=ro`,
+    `0` external writes, `0 B` GPU). Independently replayed across 5/5 Lean 4 kernels
+    (`con-leche`, `con-ron`, `lean-kernel-challenge`, `leanchecker-paranoid`, `nanoda_bin`).
+  authors:
+    - "Jordan D. Endres"
+  responsible_maintainers:
+    - "Jordan D. Endres"
+  license: "MIT AND CC0-1.0 AND CC-BY-4.0"
+
+classification:
+  arxiv:
+    - "econ.EM"
+    - "stat.ME"
+    - "math.ST"
+    - "cs.LO"
+  msc2020:
+    - "62P20"
+    - "62F03"
+    - "62G05"
+    - "68V15"
+
+sources:
+  - title: "Never too LATE: Exploiting restrictions for inference on the Local Average Treatment Effect"
+    authors:
+      - "Xavier D'Haultfoeuille"
+      - "Yagan Hazard"
+      - "Philipp Ketz"
+    id: "https://arxiv.org/abs/2611.21496v1"
+    type: "preprint"
+    location: "Theorem 1, Lemma 1, Sections 2.2-2.5, Eqs. (3)-(15) (Lean algebraic formalization); Proposition 3 & Appendix A Table 2 (Python zero-MC 4-QP engine)"
+    relationship: "formalizes"
+    license: "arXiv"
+    author_endorsement: "none"
+    note: "Primary econometric reference: finite-dimensional algebraic core formalized in Pure-Init Lean 4.37.0 (108 audited project-owned public theorems across 5 pillars + Compositional + RatQAlgebra) and verified 1:1 against 144 exact rational golden vectors."
+  - title: "ConstellationCore v1.5.0: Shared Pure-Init Lean 4 Verification Canon (RatQ, LinAlg, CertComb, WireJson)"
+    authors:
+      - "Jordan D. Endres"
+    id: "https://doi.org/10.5281/zenodo.25631974"
+    type: "software"
+    location: "dist/ConstellationCoreSingle.lean (vendored verbatim at lean/Vendor/ConstellationCoreSingle.lean; Concept DOI 10.5281/zenodo.25448872)"
+    relationship: "builds-on"
+    license: "MIT"
+    author_endorsement: "none"
+    note: "Verbatim unmodified shared canon (225,993 B, 5,019 raw lines / 4,109 stripped code LOC, 254 public canon theorems, commit a48bb7a7f45f06b4008528ef8910ff870c16e7d2, SHA-256 81612c0a66d0f6a78d5bf24e82d7f6deb6fae7819a8c57b4f40f1d01357256fc), excluded from the project-owned Tier-1 TCB denominator."
+
+related_formalizations:
+  - id: "https://doi.org/10.5281/zenodo.25448872"
+    relationship: "builds-on"
+    note: >-
+      Consumes ConstellationCore v1.5.0 across 4 pillars (RatQ, LinAlg, CertComb, WireJson; 28
+      canon references) for division-free ordered rational proofs, finite sums and matrix
+      multiplication, certificate combinators, and deterministic LF-safe JSON golden emission.
+  - id: "https://github.com/pmhayden/passive-quantum-memory"
+    relationship: "other"
+    note: >-
+      Structural alignment with the Palomar minimal-import Challenge.lean, formalization.yaml
+      (v0.4), and comparator.json multi-kernel replay convention.
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "Gemini 4 Neon (XHigh)"
+      framework: "Antigravity"
+      tool_setup: >-
+        Pure-Init Lean 4.37.0 Lake build (`lake_dir = "lean"`), `#guard_msgs` exact axiom pinning,
+        8/8 lowercase failing negative controls (`lean/neg/neg_*.lean`), executable Lean-to-Python
+        exact `fractions.Fraction` golden-vector parity (144 vectors, 744 scalar comparisons),
+        stdlib-only zero-MC at-most-4-QP CLR engine with 4-class red-team suite (RT1-RT4),
+        read-only Channel-1 Connectome audit (`?mode=ro`), and `agy-verify` 5-kernel paranoid replay
+      cost:
+        hardware: "CPU-only Lean 4.37.0 + Python 3 verification (0 B GPU)"
+  notes: >-
+    Research direction, specification architecture, and verification gates were directed and
+    reviewed by Jordan D. Endres (ORCID 0009-0007-1081-324X) with AI assistance from Gemini 4 Neon
+    (XHigh); all Lean 4.37.0 proofs, negative controls, exact rational oracle parity checks,
+    red-team tests, and 5-kernel replays (`con-leche`, `con-ron`, `lean-kernel-challenge`,
+    `leanchecker-paranoid`, `nanoda_bin`) were independently machine-checked. Independent personal
+    research by Jordan D. Endres; not affiliated with, endorsed by, or sponsored by Xavier
+    D'Haultfoeuille, Yagan Hazard, Philipp Ketz, CREST, PSE, Google LLC, Google DeepMind,
+    Alphabet Inc., or Springer Nature / Nature Portfolio.
+
+status:
+  scope: >-
+    Covers 18 positive Pure-Init Lean 4.37.0 modules under `lean/` (`lake_dir = "lean"`: 17
+    project-owned modules + 1 verbatim vendored `ConstellationCoreSingle.lean`; 62/62 Lake jobs,
+    0 `sorry`, 0 Mathlib), 8 lowercase failing negative controls (`lean/neg/neg_01..08.lean`),
+    144 Lean-emitted exact rational golden vectors (`744` scalar comparisons, `r = 1.0`), stdlib
+    Python `python/late_clr.py`, `scripts/channel1_connectome_late_audit.py`, and 11 pytest
+    verification & red-team tests. `lean/VerifyAxioms.lean` audits all 108 project-owned public
+    theorems (58 domain theorems across Pillars P1-P5 + Compositional and 50 `RatQAlgebra`
+    algebra theorems; 20 `[]`, 88 `[propext]`, 0 `Classical.choice`, 0 `Quot.sound`; plus 254
+    vendored canon = 362 public theorems total). `lean/Challenge.lean` restates 27 anonymous
+    headline examples and axiom-pins 54 headline theorems (16 `[]`, 38 `[propext]`, 0
+    `Classical.choice`, 0 `Quot.sound`, 0 `sorryAx`, 0 `native_decide`).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+  lean_toolchain: "leanprover/lean4:v4.37.0"
+  challenge_file: "lean/Challenge.lean"
+  verification_command: "python scripts/verify_all.py --strict"
+  main_results:
+    - declaration: "LateCert.Proofs.KitagawaPolyhedron.thm1_binary_kitagawa_late_bounds"
+      file: "lean/LateCert/Proofs/KitagawaPolyhedron.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.KitagawaPolyhedron.sec222_k3_simplex_late_bounds"
+      file: "lean/LateCert/Proofs/KitagawaPolyhedron.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.KitagawaPolyhedron.sec222_general_k_simplex_late_bounds"
+      file: "lean/LateCert/Proofs/KitagawaPolyhedron.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.KitagawaPolyhedron.eq13_14_continuous_partition_rf_enclosure"
+      file: "lean/LateCert/Proofs/KitagawaPolyhedron.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.KitagawaPolyhedron.eq13_14_continuous_partition_late_bounds"
+      file: "lean/LateCert/Proofs/KitagawaPolyhedron.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.KitagawaPolyhedron.witness_W2_defier_violation"
+      file: "lean/LateCert/Proofs/KitagawaPolyhedron.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.KitagawaPolyhedron.witness_W2_global_min_sq_dist"
+      file: "lean/LateCert/Proofs/KitagawaPolyhedron.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.WeakIvLinearNull.eq7_weak_iv_linear_null_equiv"
+      file: "lean/LateCert/Proofs/WeakIvLinearNull.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.WeakIvLinearNull.eq7_zero_origin_universal_in_null"
+      file: "lean/LateCert/Proofs/WeakIvLinearNull.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.WeakIvLinearNull.eq7_out_of_range_gt_one_collapses_null"
+      file: "lean/LateCert/Proofs/WeakIvLinearNull.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.WeakIvLinearNull.eq7_out_of_range_lt_neg_one_collapses_null"
+      file: "lean/LateCert/Proofs/WeakIvLinearNull.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.WeakIvLinearNull.witness_W1_weak_iv_zero_first_stage"
+      file: "lean/LateCert/Proofs/WeakIvLinearNull.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.SchurSufficientStat.lemma1_schur_orthogonality"
+      file: "lean/LateCert/Proofs/SchurSufficientStat.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.SchurSufficientStat.lemma1_schur_bilinear_orthogonality"
+      file: "lean/LateCert/Proofs/SchurSufficientStat.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.SchurSufficientStat.lemma1_matrix_inverse_C_BA"
+      file: "lean/LateCert/Proofs/SchurSufficientStat.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.SchurSufficientStat.lemma1_matrix_inverse_BA_C"
+      file: "lean/LateCert/Proofs/SchurSufficientStat.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.SchurSufficientStat.lemma1_integer_CBA_matMul_id"
+      file: "lean/LateCert/Proofs/SchurSufficientStat.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.ConstrainedLrAndCi.eq10_lr_nonneg_from_nesting"
+      file: "lean/LateCert/Proofs/ConstrainedLrAndCi.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.ConstrainedLrAndCi.sec24_constrained_estimator_in_null"
+      file: "lean/LateCert/Proofs/ConstrainedLrAndCi.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.ConstrainedLrAndCi.sec24_constrained_estimator_in_clr_ci"
+      file: "lean/LateCert/Proofs/ConstrainedLrAndCi.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.ConstrainedLrAndCi.sec24_constrained_estimator_min_in_ci"
+      file: "lean/LateCert/Proofs/ConstrainedLrAndCi.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.ConstrainedLrAndCi.sec224_constrained_null_dominates_ar"
+      file: "lean/LateCert/Proofs/ConstrainedLrAndCi.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.ConstrainedLrAndCi.witness_W3_boundary_lr_dominates_ar"
+      file: "lean/LateCert/Proofs/ConstrainedLrAndCi.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.Channel1Bridge.channel1_iv_late_polyhedral_sound"
+      file: "lean/LateCert/Proofs/Channel1Bridge.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.Channel1Bridge.channel1_all_cohorts_sound"
+      file: "lean/LateCert/Proofs/Channel1Bridge.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.Compositional.latecert_five_pillar_crown"
+      file: "lean/LateCert/Proofs/Compositional.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.Compositional.latecert_three_witnesses_hold"
+      file: "lean/LateCert/Proofs/Compositional.lean"
+      sorry_count: 0
+    - declaration: "LateCert.Proofs.Compositional.latecert_wire_json_lf_hygiene"
+      file: "lean/LateCert/Proofs/Compositional.lean"
+      sorry_count: 0

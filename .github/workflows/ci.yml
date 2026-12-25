@@ -1,0 +1,50 @@
+name: LateCert CI (Pure-Init Lean 4.37.0 + Python Zero-MC CLR)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      CUDA_VISIBLE_DEVICES: "-1"
+      ELAN_NO_UPDATE: "1"
+      PYTHONUTF8: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan & Lean 4.37.0
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Setup Python & pytest/ruff
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install test tools
+        run: python -m pip install --upgrade pytest ruff
+      - name: Build Lean 4.37.0 & check axioms + neg/ controls
+        working-directory: lean
+        run: |
+          set -euo pipefail
+          lake build
+          lake env lean -D warningAsError=true -D warn.sorry=true VerifyAxioms.lean
+          lake env lean -D warningAsError=true -D warn.sorry=true Challenge.lean
+          lake exe emit_golden_vectors --stdout | diff -u ../artifacts/golden_vectors.json -
+          for f in neg/neg_*.lean; do
+            if lake env lean -D warningAsError=true -D warn.sorry=true "$f"; then
+              echo "ERROR: $f unexpectedly passed!" >&2
+              exit 1
+            fi
+          done
+      - name: Run ruff, Dual-TCB audit, verify_all, and pytest
+        run: |
+          set -euo pipefail
+          ruff check --no-cache python/ scripts/ tests/
+          python -B scripts/trust_audit.py boundary --repo . --self-test --pretty
+          python -B scripts/verify_all.py --strict
+          pytest tests/ -v -p no:cacheprovider

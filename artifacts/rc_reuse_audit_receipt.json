@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "passed": true,
+  "schema_version": "rc.trust_audit.reuse_audit.v1",
+  "zero_write_ro": true,
+  "gpu_vram_mib": 0,
+  "repo": "latecert-frontier",
+  "pin_status": "PIN_VERIFIED",
+  "pin_version": "1.5.0",
+  "pin_sha256": "81612c0a66d0f6a78d5bf24e82d7f6deb6fae7819a8c57b4f40f1d01357256fc",
+  "actual_vendor_sha256": "81612c0a66d0f6a78d5bf24e82d7f6deb6fae7819a8c57b4f40f1d01357256fc",
+  "vendored_rel": "lean/Vendor/ConstellationCoreSingle.lean",
+  "latest_core_version": "1.5.0",
+  "matches_latest_core": true,
+  "project_lean_files": 17,
+  "project_decls_scanned": 203,
+  "vendor_imports_count": 3,
+  "total_canon_refs": 28,
+  "pillars_used": {
+    "ConstellationCore.CertComb": 6,
+    "ConstellationCore.LinAlg": 4,
+    "ConstellationCore.RatQ": 15,
+    "ConstellationCore.WireJson": 3
+  },
+  "duplicate_candidate_count": 0,
+  "duplicate_candidates": [],
+  "error_count": 0,
+  "findings": []
+}

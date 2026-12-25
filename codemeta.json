@@ -1,0 +1,43 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "LateCert: Pure-Init Lean 4.37.0 Polyhedral LATE Restrictions & Weak-IV-Safe Zero-MC CLR Inference (arXiv:2611.21496)",
+  "version": "1.0.0",
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "license": [
+    "https://spdx.org/licenses/MIT",
+    "https://spdx.org/licenses/CC0-1.0",
+    "https://spdx.org/licenses/CC-BY-4.0"
+  ],
+  "codeRepository": "https://github.com/inSeas0n/latecert-frontier",
+  "url": "https://jordanendres.com",
+  "programmingLanguage": [
+    "Lean 4",
+    "Python"
+  ],
+  "runtimePlatform": "Lean 4.37.0 (Pure Init) + Python 3 (stdlib only, 0 B GPU)",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0007-1081-324X",
+      "givenName": "Jordan D.",
+      "familyName": "Endres",
+      "email": "jdendres93@gmail.com",
+      "url": "https://jordanendres.com"
+    }
+  ],
+  "keywords": [
+    "LATE",
+    "Kitagawa polyhedron",
+    "conditional likelihood ratio",
+    "weak instruments",
+    "causal inference",
+    "econometrics",
+    "Lean 4",
+    "formal verification",
+    "ConstellationCore",
+    "Palomar"
+  ],
+  "description": "Pure-Init Lean 4 (v4.37.0, 0 Mathlib, 0 sorry) formal verification of the finite-dimensional algebraic core (Theorem 1, Lemma 1, Eqs. 3-15, W1-W3) and stdlib-only zero-MC 4-QP Python CLR engine (Proposition 3, Appendix A Table 2 CI inversion) for D'Haultfoeuille, Hazard & Ketz (arXiv:2611.21496v1) consuming ConstellationCore v1.5.0 (RatQ, LinAlg, CertComb, WireJson; 28 refs): 108 project-owned public theorems (58 domain + 50 RatQAlgebra; 20 zero-axiom, 88 [propext]) + 254 vendored canon = 362 total, 27 Challenge.lean examples / 54 axiom pins (5/5 Palomar kernels), 144/144 exact rational golden vectors verified 1:1 against fractions.Fraction (744 scalar checks, r = 1.0, 0.0 drift), 4/4 red-team classes (RT1-RT4), 8/8 lowercase neg/ rejections, read-only Channel-1 Connectome v10 Pillar 10B audit, and 0.8024% Tier-1 Dual-TCB (40 / 4,985 project LOC; 9,094 full-repo LOC, 0.4399%). Independent personal research by Jordan D. Endres with AI assistance from Gemini 4 Neon (XHigh); not affiliated with, endorsed by, or sponsored by Xavier D'Haultfoeuille, Yagan Hazard, Philipp Ketz, CREST, PSE, Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio."
+}

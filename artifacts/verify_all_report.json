@@ -1,0 +1,108 @@
+{
+  "schema_version": "latecert.verify_all.v1",
+  "ok": true,
+  "verdict": "PASS_ALL_VERIFIED",
+  "gpu_vram_mib": 0,
+  "lean": {
+    "ok": true,
+    "lake_build_rc": 0,
+    "verify_axioms_rc": 0,
+    "challenge_rc": 0,
+    "emit_stdout_matches_disk": true,
+    "verify_axioms_pins": {
+      "zero_axiom": 20,
+      "propext_only": 88,
+      "total": 108
+    },
+    "challenge_pins": {
+      "examples": 27,
+      "zero_axiom": 16,
+      "propext_only": 38,
+      "total": 54
+    },
+    "neg_controls_total": 8,
+    "neg_controls_genuine_refuted": 8,
+    "neg_controls": [
+      {
+        "file": "neg_01_defier_in_kitagawa.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_02_late_exceeds_one.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_03_k3_simplex_overflow.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_04_partition_k2_outside_bin.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_05_linear_null_wrong_theta.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_06_schur_wrong_lambda_nonzero_cov.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_07_lr_lt_ar_at_w3.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_08_channel1_small_cell_admitted.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      }
+    ]
+  },
+  "golden_parity": {
+    "ok": true,
+    "verdict": "PASS_EXACT_PARITY",
+    "total_vectors": 144,
+    "matched_vectors": 144,
+    "scalar_comparisons": 744,
+    "agreement_rate": 1.0,
+    "pearson_r": 1.0,
+    "max_abs_drift": 0.0,
+    "golden_vectors_sha256": "fa79a9a37db6448aa6633ed8e17e1bf9763938332a1a8c74ade29817033357f6"
+  },
+  "dual_tcb": {
+    "ok": true,
+    "anti_goodhart_vendor_excluded": true,
+    "strata_4_project_owned": {
+      "tier1_spec_loc": 40,
+      "tier2_model_loc": 171,
+      "disjoint_proof_lean_loc": 2262,
+      "safe_host_python_loc": 2512,
+      "total_project_owned_loc": 4985,
+      "tier1_ratio": 0.008024,
+      "tier1_percent": 0.8024
+    },
+    "stratum_5_vendored_canon": {
+      "vendored_canon_loc": 4109,
+      "full_repo_loc": 9094,
+      "full_repo_tier1_ratio": 0.004399,
+      "full_repo_tier1_percent": 0.4399
+    },
+    "self_test_passed": 6,
+    "self_test_total": 6
+  },
+  "comparator_and_pin": {
+    "ok": true,
+    "core_pin_verified": true,
+    "comparator_mirror_equal": true,
+    "comparator_hash": "ee1229bf3e211bb20291ab97dfce461f6b1b4e6b862110adc478c666518bb501",
+    "comparator_files_checked": 21,
+    "comparator_sha_mismatches": []
+  }
+}

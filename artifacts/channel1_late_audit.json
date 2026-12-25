@@ -1,0 +1,247 @@
+{
+  "schema_version": "latecert.channel1_audit.v1",
+  "ok": true,
+  "read_only_mode": "sqlite_uri_mode_ro",
+  "zero_external_writes": true,
+  "gpu_vram_mib": 0,
+  "source_redacted": "connectome/ev_calibration.sqlite",
+  "decision_spine_anchor": "Decision Spine v10 Pillar 10B (binary IV/LATE)",
+  "total_resolved_rows": 74,
+  "domains_audited": 4,
+  "cohorts": [
+    {
+      "cohort": "pooled_all_resolved",
+      "n": 74,
+      "n_z1": 46,
+      "n_z0": 28,
+      "z_threshold": 0.65,
+      "d_threshold": 2.0,
+      "mu_hat_exact": {
+        "m_rf1": [
+          4,
+          23
+        ],
+        "m_rf0": [
+          -34,
+          161
+        ],
+        "m_fs": [
+          -13,
+          322
+        ]
+      },
+      "mu_hat_float": [
+        0.173913,
+        -0.21118,
+        -0.040373
+      ],
+      "in_kitagawa_polyhedron_M": false,
+      "channel1_admissible": false,
+      "euclid_proj_M_exact": {
+        "m_rf1": [
+          43,
+          644
+        ],
+        "m_rf0": [
+          0,
+          1
+        ],
+        "m_fs": [
+          43,
+          644
+        ],
+        "q_dist_sq": [
+          14009,
+          207368
+        ]
+      },
+      "wald_late_exact": null,
+      "constrained_late_exact": [
+        1,
+        1
+      ],
+      "min_cell_count": 0,
+      "small_cell_threshold": 30,
+      "small_cell_healthy": false,
+      "sigma_spd": true,
+      "clr_null_zero": {
+        "theta0": 0.0,
+        "lr_stat": 6.43177,
+        "ar_stat": 15.366837,
+        "theta_tilde": 1.0,
+        "reject_at_0_05": true,
+        "qp_solves": 4,
+        "simulation_draws": 0,
+        "decision_branch": "step3_from_2a_reject"
+      },
+      "clr_ci_95": {
+        "theta_tilde": 1.0,
+        "m_tilde": [
+          0.201809,
+          0.0,
+          0.201809
+        ],
+        "q_full": 13.09962284,
+        "g_region": [
+          [
+            1.0,
+            1.0
+          ]
+        ],
+        "ar_ci": [],
+        "intervals": [
+          [
+            0.791016,
+            1.0
+          ]
+        ],
+        "total_length": 0.208984,
+        "contains_theta_tilde": true,
+        "max_qp_per_eval": 4,
+        "simulation_draws": 0
+      },
+      "status": "KITAGAWA_BOUNDARY_PROJECTION_ACTIVE"
+    },
+    {
+      "cohort": "domain_frontier_discovery",
+      "n": 8,
+      "n_z1": 4,
+      "n_z0": 4,
+      "z_threshold": 0.087719,
+      "d_threshold": 0.087719,
+      "mu_hat_exact": {
+        "m_rf1": [
+          1,
+          4
+        ],
+        "m_rf0": [
+          1,
+          4
+        ],
+        "m_fs": [
+          1,
+          1
+        ]
+      },
+      "mu_hat_float": [
+        0.25,
+        0.25,
+        1.0
+      ],
+      "in_kitagawa_polyhedron_M": true,
+      "channel1_admissible": true,
+      "euclid_proj_M_exact": {
+        "m_rf1": [
+          1,
+          4
+        ],
+        "m_rf0": [
+          1,
+          4
+        ],
+        "m_fs": [
+          1,
+          1
+        ],
+        "q_dist_sq": [
+          0,
+          1
+        ]
+      },
+      "wald_late_exact": [
+        0,
+        1
+      ],
+      "constrained_late_exact": [
+        0,
+        1
+      ],
+      "min_cell_count": 0,
+      "small_cell_threshold": 30,
+      "small_cell_healthy": false,
+      "sigma_spd": false,
+      "clr_null_zero": {
+        "status": "SINGULAR_SAMPLE_COVARIANCE_REGULARIZATION_REQUIRED",
+        "det_sigma": 0.0
+      },
+      "clr_ci_95": null,
+      "status": "POLYHEDRAL_VALID_SMALL_CELL_WARNING_SINGULAR_SIGMA"
+    },
+    {
+      "cohort": "domain_harness2_plan",
+      "n": 39,
+      "n_z1": 39,
+      "n_z0": 0,
+      "status": "DEGENERATE_INSTRUMENT_ZERO_VAR",
+      "small_cell_healthy": false
+    },
+    {
+      "cohort": "domain_radar",
+      "n": 20,
+      "n_z1": 10,
+      "n_z0": 10,
+      "z_threshold": 0.6,
+      "d_threshold": 4.7,
+      "mu_hat_exact": {
+        "m_rf1": [
+          0,
+          1
+        ],
+        "m_rf0": [
+          -3,
+          5
+        ],
+        "m_fs": [
+          0,
+          1
+        ]
+      },
+      "mu_hat_float": [
+        0.0,
+        -0.6,
+        0.0
+      ],
+      "in_kitagawa_polyhedron_M": false,
+      "channel1_admissible": false,
+      "euclid_proj_M_exact": {
+        "m_rf1": [
+          0,
+          1
+        ],
+        "m_rf0": [
+          0,
+          1
+        ],
+        "m_fs": [
+          0,
+          1
+        ],
+        "q_dist_sq": [
+          9,
+          25
+        ]
+      },
+      "wald_late_exact": null,
+      "constrained_late_exact": null,
+      "min_cell_count": 0,
+      "small_cell_threshold": 30,
+      "small_cell_healthy": false,
+      "sigma_spd": false,
+      "clr_null_zero": {
+        "status": "SINGULAR_SAMPLE_COVARIANCE_REGULARIZATION_REQUIRED",
+        "det_sigma": 0.0
+      },
+      "clr_ci_95": null,
+      "status": "KITAGAWA_BOUNDARY_PROJECTION_ACTIVE_SINGULAR_SIGMA"
+    },
+    {
+      "cohort": "domain_reflex_ab",
+      "n": 7,
+      "n_z1": 7,
+      "n_z0": 0,
+      "status": "DEGENERATE_INSTRUMENT_ZERO_VAR",
+      "small_cell_healthy": false
+    }
+  ],
+  "epistemic_note": "All cohorts with min_cell_count < 30 are explicitly flagged under Sec. 2.2.3 small-cell diagnostics so normal-approximation CLR CIs are never overstated on sparse telemetry strata."
+}
