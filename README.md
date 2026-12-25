@@ -12,7 +12,7 @@
   </picture>
 </p>
 
-[![Lean 4.37.0](https://img.shields.io/badge/Lean-4.37.0%20Pure--Init-1A73E8)](lean/lean-toolchain)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25638110.svg)](https://doi.org/10.5281/zenodo.25638110) [![Lean 4.37.0](https://img.shields.io/badge/Lean-4.37.0%20Pure--Init-1A73E8)](lean/lean-toolchain)
 [![Palomar 5/5](https://img.shields.io/badge/Palomar-5%2F5%20Kernels-0D7A44)](comparator.json)
 [![Exact Parity](https://img.shields.io/badge/Golden%20Vectors-144%2F144%20(r%3D1.0)-7C3AED)](artifacts/golden_vectors.json)
 [![Red-Team](https://img.shields.io/badge/Red--Team-RT1--RT4%20Pass-0D7A44)](tests/test_red_team.py)

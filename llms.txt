@@ -1,6 +1,7 @@
 # LateCert — Pure-Init Lean 4.37.0 Polyhedral LATE & Zero-MC CLR (`arXiv:2611.21496`)
 > Formal 5-pillar Kitagawa polyhedron, weak-IV linear null, bilinear Schur sufficient statistic, constrained LR/CI, and Channel-1 Connectome v10 Pillar 10B certification for D'Haultfoeuille, Hazard & Ketz (`arXiv:2611.21496v1`), consuming verbatim ConstellationCore v1.5.0 (`RatQ`, `LinAlg`, `CertComb`, `WireJson`; 28 refs) with stdlib Python zero-MC 4-QP CLR inference.
 > Author: Jordan D. Endres (Independent Researcher, Madison, WI, ORCID 0009-0007-1081-324X, https://jordanendres.com). AI: Gemini 4 Neon (XHigh). Independent research; not affiliated with paper authors, CREST, PSE, Google/DeepMind/Alphabet, or Springer Nature.
+> DOI (`v1.0.0`): https://doi.org/10.5281/zenodo.25638110 | Concept: https://doi.org/10.5281/zenodo.25638109
 
 ## Verified Metrics (0 B GPU)
 - Lean 4.37.0 (`lake_dir = "lean"`): 18 positive modules (17 owned + 1 vendored `ConstellationCoreSingle.lean` v1.5.0, 62/62 jobs, 0 Mathlib, 0 sorry, 0 native_decide)
